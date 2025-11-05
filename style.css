@@ -1,0 +1,44 @@
+body {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.counterContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box;
+    background-color: aliceblue;
+    border-radius: 20px;
+    border: solid black 1px;
+    gap: 20px;
+    max-width: 600px;
+    margin: 50px auto;
+    /* centra orizzontalmente */
+    width: fit-content;
+    /* adatta la larghezza al contenuto */
+}
+
+.btnContainer {
+    display: flex;
+    gap: 2em;
+
+}
+
+#displayNum {
+    font-size: 3em;
+    background-color: hsla(0, 0%, 50%, 0.900);
+    padding: 10px 30px 10px 30px;
+    border: solid black 1px;
+}
+
+button {
+    padding: 1.2em;
+    background-color: blueviolet;
+    border: solid black 2px;
+    border-radius: 20px;
+    font-size: 1.5em;
+    cursor: pointer;
+}
